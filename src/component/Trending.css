@@ -1,0 +1,210 @@
+.nike-footer {
+    width: 100%;
+    background: #fff;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.footer-trending {
+    width: 70%;
+    margin: 0 auto;
+    padding: 8% 0 5%;
+    text-align: center;
+}
+
+.footer-trending h2 {
+    margin: 0;
+    font-size: 4rem;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -3px;
+}
+
+.footer-trending > p {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #222;
+}
+
+
+
+
+.trending-grid {
+    width: 80%;
+    margin: 2rem auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 2rem 1rem;
+}
+
+.trending-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.trending-item img {
+    width: 4rem;
+    height: 3rem;
+
+    object-fit: contain;
+
+    transition: 0.3s ease;
+}
+
+.trending-item span {
+    margin-top: 0.5rem;
+
+    font-size: 0.6rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.trending-item:hover img {
+    transform: scale(1.15);
+}
+
+
+
+
+.footer-main {
+    width: 70%;
+    margin: 0 auto;
+    padding: 3% 0 2%;
+}
+
+
+
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 1.5rem;
+}
+
+.footer-logo img{
+     width:10%;
+}
+
+
+
+
+.footer-top-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1.5rem;
+}
+
+.footer-top-links a {
+    color: #111;
+    text-decoration: none;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.footer-top-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   FOOTER COLUMNS
+========================= */
+
+.footer-columns {
+    width: 70%;
+    margin: 4rem auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 3rem;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-column h3 {
+    margin: 0 0 1rem;
+
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.footer-column a {
+    margin-bottom: 0.7rem;
+
+    color: #666;
+    text-decoration: none;
+
+    font-size: 0.7rem;
+
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #111;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .footer-trending {
+        width: 90%;
+    }
+
+    .trending-grid {
+        width: 100%;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer-main {
+        width: 90%;
+    }
+
+    .footer-columns {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .footer-trending h2 {
+        font-size: 2.5rem;
+    }
+
+    .trending-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem 1rem;
+    }
+
+    .footer-top-links {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .footer-columns {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}

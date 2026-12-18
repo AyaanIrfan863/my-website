@@ -1,0 +1,165 @@
+.airtime{
+    width:100%;
+    height: 100%;
+    margin:0;
+    padding:0;
+    padding-bottom: 1%;
+}
+
+.airtime-top{
+    width:100%;
+    height:35vh;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:2%;
+   
+}
+
+.nba-logo{
+    height:11rem;
+    object-fit:contain;
+}
+
+.dot{
+    width:18px;
+    height:18px;
+    background:#1b56a5;
+    border-radius:50%;
+}
+
+.airtime-top h1{
+    font-size:4rem;
+    font-weight:900;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    color:#000;
+}
+
+.nike-logo{
+    width:7rem;
+    object-fit:contain;
+}
+
+.airtime-banner{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    padding-bottom: 1%;
+}
+
+.airtime-banner img{
+    width:100%;
+    height:fit-content;
+    object-fit:cover;
+    display:block;
+ 
+}
+
+@media (max-width:768px){
+
+    .airtime-top{
+        height:25vh;
+        gap:1rem;
+    }
+
+    .nba-logo{
+        height:6rem;
+    }
+
+    .airtime-top h1{
+        font-size:2rem;
+    }
+
+    .nike-logo{
+        width:4rem;
+    }
+
+    .airtime-banner{
+        height:55vh;
+    }
+
+}
+.airtime-banner{
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.banner-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+   
+}
+
+.banner-content{
+    position: absolute;
+    bottom: 1%;
+    left: 6%;
+    color: #fff;
+    z-index: 2;
+    width: 90%;
+     
+}
+
+.title{
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 1rem;
+    white-space: nowrap;   
+    letter-spacing: -2px;
+}
+
+.description{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #fffefe;
+}
+
+.banner-buttons{
+    display: flex;
+    gap: 1rem;
+   margin-bottom: 1rem;
+}
+
+.btn{
+    padding: 0.9rem 2rem;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.btn-primary{
+    background: #fff;
+    color: #000;
+}
+
+.btn-secondary{
+    background: rgba(255,255,255,.2);
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+
+.airtime-banner::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.95) 0%,
+        rgba(0,0,0,0.6) 35%,
+        rgba(0,0,0,0.2) 60%,
+        transparent 100%
+    );
+    z-index: 1;
+}
+

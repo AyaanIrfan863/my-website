@@ -1,0 +1,151 @@
+.main-top{
+    background-color: #fff;
+  height: 100vh;
+  width: 100%;
+     margin: 8rem auto;
+}
+
+
+.run-nike {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+.run-nike img {
+    width: 10%;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap');
+
+.hero-banner {
+
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  overflow: hidden;
+   background-color: #fff;
+  margin: 10px auto 20px;
+  
+}
+
+.banner-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  padding: 50px;
+}
+
+.banner-content {
+  color: #ffffff;
+  max-width: 500px;
+    font-family: 'Oswald', 'Futura Bold', sans-serif;
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1;
+  
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #e5e5e5;
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.btn-primary:hover {
+  background-color: #e5e5e5;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    height: 70vh;
+    
+  }
+
+  .run-nike{
+    height: fit-content;
+  }
+
+  .banner-overlay {
+    padding: 25px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .banner-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+
+
+
